@@ -48,6 +48,17 @@ a:focus-visible,
   color: #333;
 }
 
+.post-read-more {
+  margin-top: -.5rem;
+}
+
+.post-read-more a {
+  color: #6a9fb5;
+  font-family: "PT Sans", Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
 .archive-section {
   scroll-margin-top: 1rem;
   margin-top: 2.5rem;
@@ -73,7 +84,7 @@ a:focus-visible,
 
 .post-navigation {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: .75rem;
   padding-top: 2rem;
   padding-bottom: 2rem;
@@ -86,13 +97,13 @@ a:focus-visible,
   padding: 1rem;
   border: 1px solid #eee;
   border-radius: .35rem;
-  background-color: #fafafa;
+  background-color: transparent;
 }
 
 .post-navigation-item:hover,
 .post-navigation-item:focus {
   border-color: #d5d5d5;
-  background-color: #f5f5f5;
+  background-color: transparent;
   text-decoration: none;
 }
 
@@ -106,8 +117,8 @@ a:focus-visible,
 }
 
 .post-navigation-newer {
-  grid-column: 1;
-  text-align: left;
+  grid-column: 2;
+  text-align: right;
 }
 
 /* Wider content column. Overrides lanyon.css `.container` defaults (28/32/38rem). */

@@ -25,6 +25,7 @@ title: Blogs
     <span class="post-date">{{ post.date | date_to_string: "ordinal", "US" }} | </span>
     <span class="post-category">{{ post.category }}</span>
     {{ post.excerpt }}
+    <p class="post-read-more"><a href="{{ post.url | relative_url }}">Read more</a></p>
   </div>
   {% endif %}
   {% endfor %}
@@ -40,6 +41,7 @@ title: Blogs
     <span class="post-date">{{ post.date | date_to_string: "ordinal", "US" }} | </span>
     <span class="post-category">{{ post.category }}</span>
     {{ post.excerpt }}
+    <p class="post-read-more"><a href="{{ post.url | relative_url }}">Read more</a></p>
   </div>
   {% endif %}
   {% endfor %}
