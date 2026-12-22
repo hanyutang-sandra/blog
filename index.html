@@ -4,8 +4,7 @@ title: Blogs
 ---
 
 <div class="filters">
-  <label class="visually-hidden" for="category-filter">Filter by category</label>
-  <select id="category-filter">
+  <select id="category-filter" aria-label="Filter by category">
     <option value="all">All Categories</option>
     {% for category in site.categories %}
       <option value="{{ category[0] | downcase }}">{{ category[0] | capitalize }}</option>
