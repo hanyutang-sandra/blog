@@ -4,7 +4,7 @@ title: Blogs
 ---
 
 <div class="filters">
-  <select id="category-filter" aria-label="Filter by category">
+  <select id="category-filter">
     <option value="all">All Categories</option>
     {% for category in site.categories %}
       <option value="{{ category[0] | downcase }}">{{ category[0] | capitalize }}</option>
@@ -14,10 +14,10 @@ title: Blogs
 
 <div class="posts" id="paginated-posts">
   {% for post in paginator.posts %}
-  {% if post.tag == 'Featured' %}
+  {% if post.tag == 'Featured'%}
   <div class="post">
     <h1 class="post-title">
-      <a href="{{ post.url | relative_url }}">
+      <a href="{{ post.url | absolute_url }}">
         {{ post.title }}
       </a>
     </h1>
@@ -30,13 +30,16 @@ title: Blogs
   {% endfor %}
 </div>
 
-<div class="posts" id="all-posts" hidden>
+<div class="posts" id="all-posts" style="display: none;">
   {% for post in site.posts %}
-  {% if post.tag == 'Featured' %}
-  <div class="post" data-category="{{ post.category | downcase | escape }}">
+  {% if post.tag == 'Featured'%}
+  <div class="post">
     <h1 class="post-title">
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <a href="{{ post.url | absolute_url }}">
+        {{ post.title }}
+      </a>
     </h1>
+
     <span class="post-date">{{ post.date | date_to_string: "ordinal", "US" }} | </span>
     <span class="post-category">{{ post.category }}</span>
     {{ post.excerpt }}
@@ -45,19 +48,19 @@ title: Blogs
   {% endfor %}
 </div>
 
-<nav class="pagination" aria-label="Blog pagination">
+<div class="pagination">
   {% if paginator.previous_page %}
     {% if paginator.page == 2 %}
-      <a class="pagination-item newer" rel="prev" href="{{ '/' | relative_url }}">Newer posts</a>
+      <a class="pagination-item newer" href="{{ '/' | absolute_url }}">Newer</a>
     {% else %}
-      <a class="pagination-item newer" rel="prev" href="{{ paginator.previous_page_path | relative_url }}">Newer posts</a>
+      <a class="pagination-item newer" href="{{ paginator.previous_page_path | absolute_url }}">Newer</a>
     {% endif %}
   {% else %}
-    <span class="pagination-item newer" aria-disabled="true">Newer posts</span>
+    <span class="pagination-item newer">Next</span>
   {% endif %}
   {% if paginator.next_page %}
-    <a class="pagination-item older" rel="next" href="{{ paginator.next_page_path | relative_url }}">Older posts</a>
+    <a class="pagination-item older" href="{{ paginator.next_page_path | absolute_url }}">Previous</a>
   {% else %}
-    <span class="pagination-item older" aria-disabled="true">Older posts</span>
+    <span class="pagination-item older">Previous</span>
   {% endif %}
-</nav>
+</div>
