@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "When Things Are No Longer Working: An Engineer's Approach to Speaking Up About Work Friction"
+description: "A practical escalation framework for engineers who need to recognize recurring work friction, speak up earlier, and protect their well-being."
 category: Work
 tag: Featured
 ---

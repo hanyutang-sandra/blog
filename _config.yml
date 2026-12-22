@@ -1,10 +1,13 @@
 # Setup
 title:               Hanyu
 tagline:             "Blog"
-description:         "Hello! My name is Hanyu Tang. Welcome to my blog :)"
+description:         "Hello! My name is Hanyu Tang. Welcome to my blog :). I write about iOS, Swift, software engineering, product development, and many more"
 url:                 https://blog.hanyutang-sandra.site
 baseurl:             ''
+lang:                en_GB
+timezone:            Europe/London
 paginate:            5
+paginate_path:       "/page:num/"
 permalink:           pretty
 excerpt_separator:   <!--more-->
 
@@ -14,6 +17,13 @@ author:
   url:               https://hanyutang-sandra.site
   email:             hanyutang.sandra@gmail.com
 
+social:
+  name:              Hanyu Tang
+  links:
+    - https://hanyutang-sandra.site
+    - https://www.linkedin.com/in/hanyutang-sandra/
+    - https://github.com/hanyutang-sandra
+
 # Gems
 plugins:
   - jekyll-paginate
@@ -22,4 +32,3 @@ plugins:
 
 # Custom vars
 version:             1.1.0
-google_analytics_id: UA-146052-15

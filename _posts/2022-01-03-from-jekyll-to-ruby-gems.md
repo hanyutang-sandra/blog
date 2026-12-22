@@ -1,6 +1,7 @@
 ---
 layout: post
 title: From a Jekyll blog to Ruby (Basics)
+description: "A practical introduction to Ruby, Gems, RubyGems, and Gemfiles for developers coming from Python or JavaScript."
 category: Tech
 tag: Featured
 ---

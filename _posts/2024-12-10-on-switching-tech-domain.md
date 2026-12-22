@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Was I Wrong to Switch Tech Domain
+description: "A personal reflection on switching from full-stack web development to iOS engineering and how that decision shaped my career."
 category: Misc
 tag: Secret
 ---

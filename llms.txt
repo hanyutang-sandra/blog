@@ -1,0 +1,22 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.title }}
+
+> {{ site.description }}
+
+This is the personal blog of {{ site.author.name }}. The canonical website is {{ site.url }}.
+
+## Main pages
+
+- [Latest posts]({{ '/' | absolute_url }}): The newest writing, with standard pagination.
+- [All posts]({{ '/archive/' | absolute_url }}): A complete archive grouped by topic.
+- [About the author]({{ '/about/' | absolute_url }}): Background and contact information.
+- [Atom feed]({{ '/atom.xml' | absolute_url }}): The latest posts in Atom format.
+
+## Posts
+
+{% for post in site.posts %}{% if post.tag == 'Featured' %}- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | normalize_whitespace }}
+{% endif %}{% endfor %}

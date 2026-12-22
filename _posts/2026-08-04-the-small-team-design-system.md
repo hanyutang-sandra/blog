@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Small Team Design System in the AI Era
+description: "A lightweight approach to design systems for small engineering teams, including reusable layers and practices for AI-assisted development."
 category: Tech
 tag: Featured
 ---

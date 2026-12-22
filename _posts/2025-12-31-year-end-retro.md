@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2025 - Year In Review
+description: "A personal 2025 retrospective covering career change, learning, books, relocation, and the moments that shaped the year."
 category: Work
 tag: Featured
 ---
@@ -9,7 +10,7 @@ I can’t remember where I saw my first *Year in Review*. It was probably Google
 
 Fast forward to 2025, *Year in Review* is everywhere: Spotify, Instagram, LinkedIn...... even ChatGPT. I expected it to feel awkward, but OpenAI handled it surprisingly well.
 
-<img title="" src="/assets/images/IMG-0798.jpg" alt="Still Life with MacBook and Dog Bowl - ChatGPT, 2025" width="338" data-align="center">
+<img src="/assets/images/IMG-0798.jpg" alt="Still Life with MacBook and Dog Bowl — ChatGPT, 2025" width="338" height="433" loading="lazy" decoding="async" data-align="center">
 
 I’ve always found retrospectives useful, both for clarity and for growth. So here it is: my reflection on 2025.
 
@@ -49,7 +50,7 @@ Preparing for interviews pushed me to deliberately refresh those foundations. I 
 
 
 
-<img title="LC Status" src="/assets/images/Screenshot-2026-01-02-at-4-48-59-PM.png" alt="LC Status" width="521" data-align="center">
+<img title="LeetCode status" src="/assets/images/LC-screenshot.png" alt="LeetCode progress status" width="521" height="200" loading="lazy" decoding="async" data-align="center">
 
 
 
@@ -75,17 +76,17 @@ I don’t view this as a pivot away from client engineering, but I do believe th
 
 This year, my reading leaned heavily toward utility. The two books I spent the most time with were [Cracking the Coding Interview](https://www.goodreads.com/book/show/25707092) and [Designing Data-Intensive Applications](https://www.goodreads.com/book/show/23463279-designing-data-intensive-applications?ref=nav_sb_ss_1_38). Both were useful, but in a very specific, purpose-driven way.
 
-<img title="" src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1441834930i/25707092.jpg" alt="" width="290" data-align="center">
+<img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1441834930i/25707092.jpg" alt="Cracking the Coding Interview book cover" width="290" loading="lazy" decoding="async" data-align="center">
 
 Somewhat surprisingly, this was my first time reading *Cracking the Coding Interview* end to end. Going through it brought back vivid memories from my school years practicing Olympiad-style math: problems that start deceptively simple, then ramp up quickly until the gap between “almost there” and “correct” feels enormous. It’s frustrating in familiar ways, but it’s also one of the few places where core algorithmic patterns are explained systematically outside schools.
 
-<img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1415816873i/23463279.jpg" title="" alt="" data-align="center">
+<img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1415816873i/23463279.jpg" alt="Designing Data-Intensive Applications book cover" loading="lazy" decoding="async" data-align="center">
 
 *Designing Data-Intensive Applications* is unapologetically backend-focused, and it’s a *very* demanding read. Still, as a client engineer, I found it surprisingly valuable. Modern iOS and macOS apps aren’t just UI layers. Instead they’re distributed systems in miniature, with persistence, synchronization, APIs, and failure modes. This book helped me step out of a purely UX-centric mindset and think more rigorously about data flow, consistency, and architecture on the client side. It’s not an easy read, but it’s one that reshapes how you think.
 
 ## Gourdy
 
-<img title="" src="/assets/images/IMG-0937.jpg" alt="IMG_0937.jpg" width="323" data-align="center">
+<img src="/assets/images/IMG-0937.jpg" alt="Gourdy at the end of 2025" width="323" height="431" loading="lazy" decoding="async" data-align="center">
 
 
 

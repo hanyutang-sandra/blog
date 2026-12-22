@@ -1,6 +1,7 @@
 ---
 layout: post
 title: What I have learnt from leading a 6-month-long project
+description: "Lessons from leading a six-month software project, including what worked, what did not, and how I would approach project leadership differently."
 category: Work
 tag: Featured
 ---

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Snapshotting SwiftUI Views on macOS (Three Approaches and an ImageRenderer Gotcha)
+description: "Three ways to snapshot SwiftUI views on macOS, with implementation trade-offs and an ImageRenderer synchronization gotcha."
 category: Tech
 tag: Featured
 ---
@@ -8,7 +9,7 @@ You have a SwiftUI view on macOS and you want to turn it into an `NSImage` for s
 
 [Code Sample on Github](https://github.com/hanyutang-sandra/snapshotting-swiftUI-views-on-macOS-sample-code)
 
-<img title="" src="/assets/images/snapshot.png" alt="Snapshot Profiling Result" width="686" data-align="center">
+<img src="/assets/images/snapshot.png" alt="Snapshot profiling result" width="686" height="543" loading="lazy" decoding="async" data-align="center">
 
 <!--more-->
 

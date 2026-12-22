@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Measuring Best-Effort Features: How Good is 'Good Enough'"
+description: "How to measure complex best-effort features by defining user-visible success, prioritizing critical outcomes, and choosing pragmatic instrumentation."
 category: Tech
 tag: Featured
 ---
@@ -13,7 +14,7 @@ However, it doesn't tell me something I really care as a developer: Did your dat
 
 I have no idea. And that's a problem.
 
-<img title="" src="/assets/images/burn.png" alt="Burning Data" width="686" data-align="center">
+<img src="/assets/images/burn.png" alt="Burning data animation" width="686" height="457" loading="lazy" decoding="async" data-align="center">
 
 <!--more-->
 
@@ -48,7 +49,7 @@ There are two different kinds of metrics:
 
 These two types of metrics have intersections. For example, some errors surface in code via `throw` and get handled in the UX layer with a popup: "Sorry, we encountered a system error. Please try again." Both engineering and product teams care about this. But they're also different. Some errors never surface to users, like background retries that eventually succeed, degraded caches that rebuild automatically. From an engineering perspective, these are errors worth tracking. From a product perspective, if the user never noticed, they're not product failures. The inverse is also true. Consider a search feature where the "next page" component is sent from the backend but fails to render on an older client version due to a type mismatch. No technical error is thrown and no exception is logged on the dashboard. But from a product perspective, this is a critical failure: users can't view search results past page one.
 
-<img title="" src="/assets/images/amazonfail.png" alt="Amazon Fail" width="686" data-align="center">
+<img src="/assets/images/amazonfail.png" alt="Example of a user-visible pagination failure" width="686" height="403" loading="lazy" decoding="async" data-align="center">
 
 So when we asked "Is this feature working well?" we needed to clarify: is this an engineering question or a product question? The team I'm working with heavily focuses on the product side aiming to "Build tooling to determine the real user experience of our most important features, and drive discussions about what 'good enough' is for those experiences.". This meant we needed to answer: **"Is this feature working well from the user's perspective?"** 
 

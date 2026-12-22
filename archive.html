@@ -1,0 +1,25 @@
+---
+layout: page
+title: All Posts
+description: "Browse every post by topic, including iOS, Swift, software engineering, product development, and career reflections."
+permalink: /archive/
+---
+
+<p>Browse every post by topic, or return to the <a href="{{ '/' | relative_url }}">latest posts</a>.</p>
+
+{% assign sorted_categories = site.categories | sort %}
+{% for category in sorted_categories %}
+<section class="archive-section" id="{{ category[0] | slugify }}">
+  <h2>{{ category[0] }}</h2>
+  <ol class="archive-list">
+    {% for post in category[1] %}
+    {% if post.tag == 'Featured' %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </li>
+    {% endif %}
+    {% endfor %}
+  </ol>
+</section>
+{% endfor %}
